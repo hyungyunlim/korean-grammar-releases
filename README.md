@@ -1,30 +1,25 @@
 # Korean Grammar Checker Releases
 
-This repository contains release builds for the Korean Grammar Checker application.
+한국어 맞춤법 검사기 공식 릴리즈 저장소입니다.
 
-## Download
+## 다운로드
 
-Visit the [Releases](https://github.com/hyungyunlim/korean-grammar-releases/releases) page to download the latest version.
+[Releases](https://github.com/hyungyunlim/korean-grammar-releases/releases) 페이지에서 최신 버전을 다운로드하세요.
 
-## Installation
+## 설치 방법 (macOS 전용)
 
-### macOS
-- Download the `.dmg` file for your architecture (Intel or Apple Silicon)
-- Open the downloaded file and drag the app to your Applications folder
-- The app is notarized by Apple for your security
+1. `.dmg` 파일 다운로드 (Intel 또는 Apple Silicon 버전)
+2. 다운로드한 파일을 열고 Applications 폴더로 드래그
+3. 앱은 Apple 공증을 받아 안전하게 사용할 수 있습니다
 
-### Windows
-- Download the `.exe` installer
-- Run the installer and follow the instructions
+**시스템 요구사항:**
+- macOS 10.15 (Catalina) 이상
+- Apple Silicon (M1/M2/M3) 또는 Intel 프로세서
 
-### Linux
-- Download the `.AppImage`, `.deb`, or `.rpm` file for your distribution
-- Follow your distribution's package installation instructions
+## 자동 업데이트
 
-## Updates
+앱에 자동 업데이트 기능이 내장되어 있습니다. 새 버전이 출시되면 알림을 받게 됩니다.
 
-The app includes automatic update checking. You'll be notified when new versions are available.
+## 문의
 
-## Source Code
-
-The source code is available at: [korean-grammar-svelte](https://github.com/hyungyunlim/korean-grammar-svelte)
+문제가 발생하거나 기능 제안이 있으시면 이슈를 등록해주세요.
